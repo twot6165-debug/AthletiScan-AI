@@ -1,0 +1,6 @@
+{
+  "name": "Sports Referee AI Coordinator",
+  "description": "An AI-powered sports analysis system that reviews clips, detects rule violations (such as traveling or offsides), recommends officiating calls, and explains governing rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
